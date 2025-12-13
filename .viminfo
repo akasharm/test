@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1765654188,,"wq!"
+|2,0,1765654556,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,22 +25,70 @@
 # Registers:
 
 # File marks:
-'0  1  10  ~/index.php
-|4,48,1,10,1765654188,"~/index.php"
-'1  1  11  /var/www/html/index.html
-|4,49,1,11,1765652450,"/var/www/html/index.html"
-'2  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
-|4,50,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
-'3  66  0  /etc/ssh/sshd_config
-|4,51,66,0,1765575931,"/etc/ssh/sshd_config"
+'0  1  11  ~/test.php
+|4,48,1,11,1765654556,"~/test.php"
+'1  1  11  ~/index.php
+|4,49,1,11,1765654489,"~/index.php"
+'2  1  10  ~/index.php
+|4,50,1,10,1765654188,"~/index.php"
+'3  1  11  /var/www/html/index.html
+|4,51,1,11,1765652450,"/var/www/html/index.html"
+'4  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,52,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+'5  66  0  /etc/ssh/sshd_config
+|4,53,66,0,1765575931,"/etc/ssh/sshd_config"
 
 # Jumplist (newest first):
+-'  1  11  ~/test.php
+|4,39,1,11,1765654556,"~/test.php"
+-'  1  11  ~/index.php
+|4,39,1,11,1765654489,"~/index.php"
+-'  1  11  ~/index.php
+|4,39,1,11,1765654489,"~/index.php"
+-'  1  10  ~/index.php
+|4,39,1,10,1765654188,"~/index.php"
 -'  1  10  ~/index.php
 |4,39,1,10,1765654188,"~/index.php"
 -'  1  11  /var/www/html/index.html
 |4,39,1,11,1765652450,"/var/www/html/index.html"
 -'  1  11  /var/www/html/index.html
 |4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  11  /var/www/html/index.html
+|4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  11  /var/www/html/index.html
+|4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  11  /var/www/html/index.html
+|4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  11  /var/www/html/index.html
+|4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  11  /var/www/html/index.html
+|4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  11  /var/www/html/index.html
+|4,39,1,11,1765652450,"/var/www/html/index.html"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
+-'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+|4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
 -'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
 |4,39,1,25,1765575987,"/etc/ssh/sshd_config.d/60-cloudimg-settings.conf"
 -'  1  25  /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
@@ -65,6 +113,102 @@
 |4,39,66,0,1765575931,"/etc/ssh/sshd_config"
 -'  66  0  /etc/ssh/sshd_config
 |4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  66  0  /etc/ssh/sshd_config
+|4,39,66,0,1765575931,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
+-'  1  0  /etc/ssh/sshd_config
+|4,39,1,0,1765575872,"/etc/ssh/sshd_config"
 -'  1  0  /etc/ssh/sshd_config
 |4,39,1,0,1765575872,"/etc/ssh/sshd_config"
 -'  1  0  /etc/ssh/sshd_config
@@ -84,12 +228,19 @@
 
 # History of marks within files (newest to oldest):
 
+> ~/test.php
+	*	1765654555	0
+	"	1	11
+	^	1	12
+	.	1	11
+	+	1	11
+
 > ~/index.php
-	*	1765654186	0
-	"	1	10
-	^	1	11
-	.	1	10
-	+	1	10
+	*	1765654488	0
+	"	1	11
+	^	1	12
+	.	1	11
+	+	1	11
 
 > /var/www/html/index.html
 	*	1765652448	0
